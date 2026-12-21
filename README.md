@@ -29,6 +29,7 @@
 - [OpenClaw](https://github.com/example/openclaw) - *(Use with extreme caution)* The viral, local-first AI agent runtime that highlighted the critical need for strict harness security and multi-user isolation.
 - [NemoClaw](https://github.com/NVIDIA/nemoclaw) - Nvidia's enterprise-hardened fork of OpenClaw featuring kernel-level sandboxing, deterministic routers, and zero-trust execution.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - The Model Context Protocol implementation used by Anthropic for deterministic, adversarial QA and UI evaluation within a multi-agent harness loop.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Evaluation & Benchmarking
 *Systems to empirically measure agent capability, alignment, architectural compliance, and cognitive progression.*
