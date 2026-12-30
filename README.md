@@ -37,6 +37,7 @@
 - [PostTrainBench](https://github.com/google-deepmind/posttrainbench) - Evaluates whether agents can autonomously post-train base LLMs against 7 strict benchmarks within fixed H100 compute constraints.
 - [Stripe Agent Benchmark](https://github.com/stripe/agent-benchmark) - End-to-end benchmark for agents executing real-world cross-domain glue work, API integration, and database state management.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Platform for AI quality observability, automated human feedback collection, and A/B testing of harness performance and token efficiency.
+- [NeoMundi n8n mission comparison](https://github.com/neomundi-io/n8n-nodes-neomundi) - Replays two recorded agent missions to test whether a change in reported token usage can be attributed to the corresponding workflow step.
 
 ## Enterprise Playbooks & Specifications
 *How organizations like Stripe, Shopify, and Block actually deploy agents to production without breaking their architecture.*
